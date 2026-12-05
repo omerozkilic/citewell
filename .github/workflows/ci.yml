@@ -133,6 +133,7 @@ jobs:
           build-args: |
             WITH_MODELS=false
             WITH_OCR=false
+            APT_REFRESH=${{ github.run_id }}
           tags: citewell:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max
