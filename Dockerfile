@@ -49,8 +49,12 @@ LABEL org.opencontainers.image.title="citewell" \
       org.opencontainers.image.licenses="MIT"
 
 ARG WITH_OCR=true
+# CI passes a new value on every run: without it a cached layer below would keep serving the package
+# versions of the day it was first built, and fixes published later (e.g. OpenSSL) would never arrive.
+ARG APT_REFRESH=""
 # Pick up Debian security fixes published after the base image was built; tesseract is for OCR.
-RUN apt-get update \
+RUN : "apt refresh: ${APT_REFRESH}" \
+ && apt-get update \
  && apt-get upgrade -y --no-install-recommends \
  && if [ "$WITH_OCR" = "true" ]; then \
       apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-tur tesseract-ocr-eng; \

@@ -78,6 +78,8 @@ jobs:
           push: true
           provenance: mode=max
           sbom: true
+          build-args: |
+            APT_REFRESH=${{ github.run_id }}
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha
