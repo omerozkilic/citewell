@@ -297,7 +297,8 @@ All settings are environment variables prefixed with `CITEWELL_` (or a `.env` fi
 - [x] **0.2** — PyPI install, `verify_quote`, printed page labels, search without Turkish
   characters, MCP completions, `ingest --prune`
 - [x] **0.3** — OCR for scanned PDFs, better tables, `citewell watch`, more loaders, `doctor`
-- [ ] **0.4** — OpenAI-compatible endpoint (Open WebUI), per-collection tokens
+- [x] **0.4** — OpenAI-compatible endpoint (Open WebUI), per-collection tokens, metadata filters, citation
+  export, answerability signal, web UI, Prometheus metrics
 - [ ] **1.0** — stable API, public Turkish benchmark, sparse/BM25 retriever, SQLite mode
 
 Details: [docs/roadmap.md](docs/roadmap.md) · progress in the [Roadmap issue](https://github.com/omerozkilic/citewell/issues/31) — `good first issue` and `help wanted` items are open for contributors.

@@ -38,7 +38,7 @@ and [milestone](https://github.com/omerozkilic/citewell/milestones). Issues labe
 - [x] Security: Supply chain: pip-audit, SBOM and build provenance ([#50](https://github.com/omerozkilic/citewell/issues/50))
 - [x] Security: Parser hardening and model revision pinning ([#51](https://github.com/omerozkilic/citewell/issues/51))
 
-## 0.4 — UI bridge & sharing (next)
+## 0.4 — UI bridge & sharing ✅
 - [x] OpenAI-compatible `/v1/chat/completions` adapter so UIs like Open WebUI can use Citewell ([#23](https://github.com/omerozkilic/citewell/issues/23))
   (generation delegated to a user-configured model; the core stays LLM-free — needs an ADR)
 - [x] Per-collection tokens / read scopes for the HTTP endpoint ([#24](https://github.com/omerozkilic/citewell/issues/24)), [ADR-0008](adr/0008-scoped-api-tokens.md)
@@ -51,7 +51,7 @@ and [milestone](https://github.com/omerozkilic/citewell/milestones). Issues labe
 - [x] Minimal web UI at `/ui` ([#42](https://github.com/omerozkilic/citewell/issues/42))
 - [x] Prometheus `/metrics` ([#43](https://github.com/omerozkilic/citewell/issues/43))
 
-## 1.0 and later
+## 1.0 and later (next)
 - Stable API and MCP tool contracts ([#26](https://github.com/omerozkilic/citewell/issues/26))
 - Public Turkish retrieval benchmark ([#27](https://github.com/omerozkilic/citewell/issues/27))
 - Sparse / BM25 retriever as a third ranking ([#28](https://github.com/omerozkilic/citewell/issues/28))
